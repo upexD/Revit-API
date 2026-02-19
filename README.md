@@ -27,4 +27,3 @@ The collecion of [snapshots](/snapshot) provides direct access to previous relea
 
 Revit API `CHM` Windows help files `RevitAPI.chm` contained in the Revit SDKs are available from
 the dedicated [revit-api-chms repository](https://github.com/ADN-DevTech/revit-api-chms).
-
